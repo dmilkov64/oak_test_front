@@ -1,0 +1,1 @@
+export const MESSAGE_FIELD_REQUIARED = "Это поле обязательно для заполнения"

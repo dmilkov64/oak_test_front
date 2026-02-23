@@ -1,0 +1,1 @@
+export const Delimiter = () => <div style={{margin: "10px"}}/>
